@@ -1,0 +1,1 @@
+hydra -L wordlists/usernames.txt -P wordlists/passwords.txt 127.0.0.1 ssh -t 4 -V -I -F
